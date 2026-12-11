@@ -1,0 +1,21 @@
+ .contact-container {
+        padding: 20px;
+    }
+
+    .contact-container h2 {
+        font-size: 32px;
+    }
+
+    .contact-container > p {
+        font-size: 21px;
+    }
+
+    .contact-item h3 {
+        font-size: 27px;
+    }
+
+    .contact-item a,
+    .contact-item p {
+        font-size: 22px;
+    }
+}
